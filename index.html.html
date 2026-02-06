@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Cookies & Café</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #d2691e;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            text-align: center;
+            margin: 15px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #d2691e;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: url("cookies-banner.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 8px #000;
+            font-size: 2rem;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 260px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            overflow: hidden;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card h3 {
+            margin: 15px 0 5px;
+        }
+        .card p {
+            padding: 0 15px;
+            font-size: 0.9rem;
+        }
+        footer {
+            background-color: #d2691e;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cafeteria Cookies & Café</h1>
+        <p>Sabores irresistíveis de cookies, cafés especiais e muito mais!</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#menu">Menu</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h2>Delícias para todos os momentos!</h2>
+            <p>Cookies artesanais, cafés especiais e acompanhamentos incríveis 🍪☕</p>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>Sobre Nós</h2>
+        <p>Somos uma cafeteria apaixonada por criar experiências deliciosas com cookies artesanais, cafés bem preparados e um ambiente acolhedor para você relaxar e aproveitar cada momento.</p>
+    </section>
+
+    <section id="menu" class="container">
+        <h2>Nosso Menu</h2>
+
+        <h3>🍪 Cookies & Doces</h3>
+        <div class="cards">
+            <div class="card">
+                <img src="cookie-chocolate.jpg" alt="Cookie de Chocolate">
+                <h3>Cookie de Chocolate</h3>
+                <p>Clássico com pedaços generosos de chocolate.</p>
+            </div>
+            <div class="card">
+                <img src="cookie-aveia.jpg" alt="Cookie de Aveia">
+                <h3>Cookie de Aveia</h3>
+                <p>Com aveia e frutas secas, perfeito com café.</p>
+            </div>
+            <div class="card">
+                <img src="cookie-caramelo.jpg" alt="Cookie de Caramelo">
+                <h3>Cookie de Caramelo</h3>
+                <p>Doce com toque de caramelo salgado.</p>
+            </div>
+            <div class="card">
+                <img src="cookie-pistache.jpg" alt="Cookie de Pistache">
+                <h3>Cookie de Pistache</h3>
+                <p>Leve e crocante com pistache tostado.</p>
+            </div>
+            <div class="card">
+                <img src="snickerdoodle.jpg" alt="Snickerdoodle">
+                <h3>Snickerdoodle</h3>
+                <p>Cookie tradicional com açúcar e canela.</p>
+            </div>
+        </div>
+
+        <h3>☕ Cafés e Bebidas</h3>
+        <div class="cards">
+            <div class="card">
+                <img src="espresso.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Café intenso e encorpado.</p>
+            </div>
+            <div class="card">
+                <img src="latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p>Café com leite cremoso para suavidade.</p>
+            </div>
+            <div class="card">
+                <img src="cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Equilíbrio perfeito de café e espuma de leite.</p>
+            </div>
+            <div class="card">
+                <img src="cold-brew.jpg" alt="Cold Brew">
+                <h3>Cold Brew</h3>
+                <p>Café gelado suave e refrescante.</p>
+            </div>
+            <div class="card">
+                <img src="chai-latte.jpg" alt="Chai Latte">
+                <h3>Chai Latte</h3>
+                <p>Bebida aromática de chai com leite.</p>
+            </div>
+        </div>
+
+        <h3>🥐 Acompanhamentos & Lanches</h3>
+        <div class="cards">
+            <div class="card">
+                <img src="croissant.jpg" alt="Croissant">
+                <h3>Croissant</h3>
+                <p>Folhado amanteigado, perfeito para manhãs.</p>
+            </div>
+            <div class="card">
+                <img src="muffin.jpg" alt="Muffin">
+                <h3>Muffin Sortido</h3>
+                <p>Disponível em blueberry, chocolate e nozes.</p>
+            </div>
+            <div class="card">
+                <img src="quiche.jpg" alt="Quiche">
+                <h3>Quiche</h3>
+                <p>Tradicional quiche de queijo e verduras.</p>
+            </div>
+            <div class="card">
+                <img src="sandwich.jpg" alt="Sanduíche">
+                <h3>Sanduíche Gourmet</h3>
+                <p>Com pão artesanal, queijo e peito de peru.</p>
+            </div>
+        </div>
+        
+    </section>
+
+    <section id="contato" class="container">
+        <h2>Contato</h2>
+        <p>Email: contato@cookiesecafe.com | Telefone: (41) 99999-9999</p>
+        <p>Endereço: Rua dos Sabores, 123 – Curitiba, Paraná, Brasil</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Cafeteria Cookies & Café — Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
